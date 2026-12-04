@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himalayan Escapes | Plan Trip</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; background-color: #f2f7f4; }
+header { background-color: #1f3b34; text-align: center; padding: 15px; }
+nav a { color: white; margin: 10px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1 { color: white; }
+h2 { color: #1f3b34; text-align: center; }
+form { width: 350px; margin: auto; background-color: white; border: 1px solid green; padding: 20px; }
+button { background-color: #1f3b34; color: white; padding: 8px 20px; }
+footer { background-color: #1f3b34; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a href="himalyan escapes.html">Home</a>
+<a href=".html">Destinations</a>
+<a href="1.html">Plan Trip</a>
+</nav>
+<h1>Plan Your Trip</h1>
+</header>
+
+<h2>Trip Form</h2>
+<form>
+<p>Name:<br><input type="text" required minlength="3"></p>
+<p>Email:<br><input type="email" required></p>
+<p>Phone (10 digits):<br><input type="text" pattern="[0-9]{10}" required></p>
+<p>Hill station:<br>
+<select required>
+<option value="">Choose a place</option>
+<option>Parwanoo</option>
+<option>Morni Hills</option>
+<option>Kasauli</option>
+<option>Solan</option>
+<option>Nahan</option>
+<option>Chail</option>
+<option>Shimla</option>
+</select></p>
+<p>Number of people:<br><input type="number" min="1" max="20" value="2"></p>
+<p>Travel by:<br>
+<input type="radio" name="mode" checked> Car
+<input type="radio" name="mode"> Bus
+<input type="radio" name="mode"> Train</p>
+<p>Message:<br><textarea rows="3" cols="30"></textarea></p>
+<button type="submit">Send</button>
+</form>
+
+<footer><p>Made by Your Name</p></footer>
+</body>
+</html>
